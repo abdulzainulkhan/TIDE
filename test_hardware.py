@@ -2,7 +2,7 @@ from hardware.serial_controller import SerialController
 from hardware.turret_controller import TurretController
 import time
 
-PORT = 'COM6'
+PORT = 'COM7'
 serial_ctrl = SerialController(port=PORT)
 serial_ctrl.connect()
 

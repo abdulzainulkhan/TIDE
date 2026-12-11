@@ -3,7 +3,7 @@ import time
 
 
 class SerialController:
-  def __init__(self, port='COM6', baudrate=9600, timeout=1):
+  def __init__(self, port='COM7', baudrate=9600, timeout=1):
     self.port = port
     self.baudrate = baudrate
     self.timeout = timeout

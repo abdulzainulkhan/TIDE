@@ -46,7 +46,7 @@ controller = TurretAimController(config)
 # =========================
 # INIT HARDWARE
 # =========================
-serial_ctrl = SerialController(port='COM6')
+serial_ctrl = SerialController(port='COM7')
 serial_ctrl.connect()
 
 turret = TurretController(serial_ctrl)
